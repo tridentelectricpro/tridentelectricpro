@@ -1,7 +1,7 @@
 <!-- /header.html : universal site header. Edit here and every page updates. Contains its own CSS. -->
-<link rel="icon" type="image/webp" href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp">
-<link rel="shortcut icon" type="image/webp" href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp">
-<link rel="apple-touch-icon" href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp">
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="icon" type="image/webp"/>
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="shortcut icon" type="image/webp"/>
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="apple-touch-icon"/>
 <style>
 :root{--navy:#0B1F33;--blue:#0a6fd6;--blue-dark:#0757ad;--yellow:#FFC400;--header-h:68px}
 #site-header{position:sticky;top:0;z-index:1000}
@@ -30,19 +30,13 @@
 }
 </style>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="/" aria-label="Trident Electric Pro home">
-      <img src="/images/trident-electric-pro-logo.webp" alt="Trident Electric Pro logo" width="54" height="54" fetchpriority="high">
-    </a>
-    <input class="nav-toggle" type="checkbox" id="nav-toggle">
-    <label class="nav-toggle-label" for="nav-toggle"><span class="sr-only">Open navigation</span><span class="bar"></span><span class="bar"></span><span class="bar"></span></label>
-    <nav class="main-nav" aria-label="Primary navigation">
-      <a href="/">Trident Electric</a>
-      <a href="/services/">Services</a>
-      <a href="/locations/">Locations</a>
-      <a href="/about/">About</a>
-      <a href="/contact/">Contact</a>
-    </nav>
-    <a class="header-call" href="tel:+18555990507" aria-label="Call Trident Electric at (855) 599-0507"><span>Call Now</span><strong>(855) 599-0507</strong></a>
-  </div>
+<div class="header-inner">
+<a aria-label="Trident Electric Pro home" class="brand" href="/">
+<img alt="Trident Electric Pro logo" fetchpriority="high" height="54" src="/images/trident-electric-pro-logo.webp" width="54"/>
+</a>
+<input class="nav-toggle" id="nav-toggle" type="checkbox"/>
+<label class="nav-toggle-label" for="nav-toggle"><span class="sr-only">Open navigation</span><span class="bar"></span><span class="bar"></span><span class="bar"></span></label>
+<nav aria-label="Primary navigation" class="main-nav"><a href="/">Home</a><a href="/services/">Services</a><a href="/services/christmas-holiday-electrical-services/">Holiday Services</a><a href="/locations/">Service Areas</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+<a aria-label="Call Trident Electric at (855) 599-0507" class="header-call" href="tel:+18555990507"><span>Call Now</span><strong>(855) 599-0507</strong></a>
+</div>
 </header>

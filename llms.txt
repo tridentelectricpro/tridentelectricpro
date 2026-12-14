@@ -1,51 +1,47 @@
 # Trident Electric Pro
-
-> Trident Electric is a residential and commercial electrical contractor providing electrical repairs, installations, wiring, panel upgrades, lighting, EV charger installation, generators, surge protection, smart home electrical services, heater electrical work, new construction, remodeling, pool and hot tub electrical services, commercial electrical services, and multifamily electrical services.
-
-## Business
-
-- Business Name: Trident Electric
-- Brand Name: Trident Electric Pro
-- Website: [tridentelectricpro.com](https://tridentelectricpro.com/)
-- Phone: [(855) 599-0507](tel:+18555990507)
-- Email: [tridentelectricpro@gmail.com](mailto:tridentelectricpro@gmail.com)
-- Address: 999 110th Ave NE, Bellevue, WA 98004
-- Founder: Jennifer Diana
-- Serving Since: November 11, 2011
-- Hours: Monday–Saturday 8:00 AM–5:00 PM; emergency line 24/7 at (855) 599-0507.
-
-## Primary Pages
-
-- [Home](https://tridentelectricpro.com/): Trident Electric Pro homepage
-- [About](https://tridentelectricpro.com/about/): Company background and founder
-- [Services](https://tridentelectricpro.com/services/): Full list of electrical services
-- [Locations](https://tridentelectricpro.com/locations/): Service areas by state and city
-- [Contact](https://tridentelectricpro.com/contact/): Phone, email, and request form
-
-## Services
-
-- [Electrical Repairs](https://tridentelectricpro.com/services/electrical-repairs/): Troubleshooting and repair
-- [Electrical Installation](https://tridentelectricpro.com/services/electrical-installation/): New electrical installations
-- [Electrical Panel Upgrades](https://tridentelectricpro.com/services/electrical-panel-upgrades/): Panel and service upgrades
-- [Electrical Wiring & Rewiring](https://tridentelectricpro.com/services/electrical-wiring/): Wiring and rewiring
-- [Lighting & Electrical Fixtures](https://tridentelectricpro.com/services/lighting-electrical-fixtures/): Lighting and fixture installation
-- [Switches & Outlets](https://tridentelectricpro.com/services/switches-outlets/): Switch and outlet repair and installation
-- [Baseboard & Wall Heater Electrical](https://tridentelectricpro.com/services/baseboard-wall-heaters/): Electrical work for electric heaters
-- [EV Charger Installation](https://tridentelectricpro.com/services/ev-charger-installation/): Home and commercial EV charging
-- [Generator & Backup Power](https://tridentelectricpro.com/services/generator-services/): Generator and backup power systems
-- [Surge Protection](https://tridentelectricpro.com/services/surge-protection/): Whole-home surge protection
-- [Smart Home Electrical](https://tridentelectricpro.com/services/smart-home-electrical/): Smart home electrical services
-- [Pool & Hot Tub Electrical](https://tridentelectricpro.com/services/pool-hot-tub-electrical/): Pool and hot tub electrical work
-- [New Home Electrical](https://tridentelectricpro.com/services/new-home-electrical/): New construction electrical
-- [Home Addition Electrical](https://tridentelectricpro.com/services/home-addition-electrical/): Electrical for home additions
-- [Remodeling Electrical](https://tridentelectricpro.com/services/remodeling-electrical/): Electrical for remodels
-- [Commercial Electrical](https://tridentelectricpro.com/services/commercial-electrical/): Commercial electrical services
-- [Multifamily Electrical](https://tridentelectricpro.com/services/multifamily-electrical/): Multifamily property electrical services
-
-## Service Areas
-
-- [XML Sitemap](https://tridentelectricpro.com/sitemap.xml): Complete state and city URL inventory
-
-## Focus
-
-Trident Electric focuses on electrical contracting services rather than HVAC services.
+Electrical services in Bellevue and the Eastside. Phone: (855) 599-0507.
+https://tridentelectricpro.com/
+https://tridentelectricpro.com/about/
+https://tridentelectricpro.com/blog/electrician-for-flickering-lights/
+https://tridentelectricpro.com/blog/electrician-for-power-outage/
+https://tridentelectricpro.com/contact/
+https://tridentelectricpro.com/locations/
+https://tridentelectricpro.com/locations/washington/bellevue-home-electrician/
+https://tridentelectricpro.com/locations/washington/bothell-home-electrician/
+https://tridentelectricpro.com/locations/washington/clyde-hill-home-electrician/
+https://tridentelectricpro.com/locations/washington/covington-home-electrician/
+https://tridentelectricpro.com/locations/washington/hunts-point-home-electrician/
+https://tridentelectricpro.com/locations/washington/issaquah-home-electrician/
+https://tridentelectricpro.com/locations/washington/kenmore-home-electrician/
+https://tridentelectricpro.com/locations/washington/kirkland-home-electrician/
+https://tridentelectricpro.com/locations/washington/maple-valley-home-electrician/
+https://tridentelectricpro.com/locations/washington/medina-home-electrician/
+https://tridentelectricpro.com/locations/washington/mercer-island-home-electrician/
+https://tridentelectricpro.com/locations/washington/newcastle-home-electrician/
+https://tridentelectricpro.com/locations/washington/redmond-home-electrician/
+https://tridentelectricpro.com/locations/washington/renton-home-electrician/
+https://tridentelectricpro.com/locations/washington/sammamish-home-electrician/
+https://tridentelectricpro.com/locations/washington/woodinville-home-electrician/
+https://tridentelectricpro.com/locations/washington/yarrow-point-home-electrician/
+https://tridentelectricpro.com/privacy-policy/
+https://tridentelectricpro.com/services/
+https://tridentelectricpro.com/services/baseboard-wall-heaters/
+https://tridentelectricpro.com/services/christmas-holiday-electrical-services/
+https://tridentelectricpro.com/services/commercial-electrical/
+https://tridentelectricpro.com/services/electrical-installation/
+https://tridentelectricpro.com/services/electrical-panel-upgrades/
+https://tridentelectricpro.com/services/electrical-repairs/
+https://tridentelectricpro.com/services/electrical-wiring/
+https://tridentelectricpro.com/services/emergency-electrician/
+https://tridentelectricpro.com/services/ev-charger-installation/
+https://tridentelectricpro.com/services/generator-services/
+https://tridentelectricpro.com/services/home-addition-electrical/
+https://tridentelectricpro.com/services/lighting-electrical-fixtures/
+https://tridentelectricpro.com/services/multifamily-electrical/
+https://tridentelectricpro.com/services/new-home-electrical/
+https://tridentelectricpro.com/services/pool-hot-tub-electrical/
+https://tridentelectricpro.com/services/remodeling-electrical/
+https://tridentelectricpro.com/services/smart-home-electrical/
+https://tridentelectricpro.com/services/surge-protection/
+https://tridentelectricpro.com/services/switches-outlets/
+https://tridentelectricpro.com/terms/

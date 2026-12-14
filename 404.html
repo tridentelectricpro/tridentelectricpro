@@ -1,16 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en-US">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Page Not Found | Trident Electric</title>
-<meta name="description" content="The page you requested could not be found. Browse Trident Electric services or call (855) 599-0507 for electrical help in Bellevue, WA.">
-<meta name="robots" content="noindex,follow">
-<meta name="theme-color" content="#0B1F33">
-<link rel="icon" type="image/webp" href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp">
-<link rel="apple-touch-icon" href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp">
-<link rel="preload" href="/header.html" as="fetch" crossorigin="anonymous">
-<link rel="preload" href="/footer.html" as="fetch" crossorigin="anonymous">
+<meta content="The page you requested could not be found. Browse Trident Electric services or call (855) 599-0507 for electrical help in Bellevue, WA." name="description"/>
+<meta content="noindex,follow" name="robots"/>
+<meta content="#0B1F33" name="theme-color"/>
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="icon" type="image/webp"/>
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="apple-touch-icon"/>
+<link as="fetch" crossorigin="anonymous" href="/header.html" rel="preload"/>
+<link as="fetch" crossorigin="anonymous" href="/footer.html" rel="preload"/>
 <style>
 :root{--navy:#0B1F33;--blue:#0a6fd6;--blue-dark:#0757ad;--yellow:#FFC400;--gray:#E8EDF2;--ink:#172433;--muted:#44525f;--line:#dbe3ea;--shadow:0 18px 50px rgba(11,31,51,.10);--radius:18px}
 *{box-sizing:border-box}
@@ -53,40 +54,126 @@ img{max-width:100%;display:block}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-
-<div id="site-header" data-include="/header.html"><noscript><nav class="noscript-nav" aria-label="Primary navigation"><a href="/">Home</a><a href="/services/">Services</a><a href="/locations/">Locations</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="tel:+18555990507">Call (855) 599-0507</a></nav></noscript></div>
-
+<div id="site-header"><!-- /header.html : universal site header. Edit here and every page updates. Contains its own CSS. -->
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="icon" type="image/webp"/>
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="shortcut icon" type="image/webp"/>
+<link href="https://tridentelectricpro.com/images/trident-electric-pro-logo.webp" rel="apple-touch-icon"/>
+<style>
+:root{--navy:#0B1F33;--blue:#0a6fd6;--blue-dark:#0757ad;--yellow:#FFC400;--header-h:68px}
+#site-header{position:sticky;top:0;z-index:1000}
+.site-header{background:rgba(11,31,51,.98);box-shadow:0 8px 25px rgba(0,0,0,.12);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.3}
+.site-header *{box-sizing:border-box}
+.header-inner{max-width:1240px;margin:auto;min-height:var(--header-h);padding:7px 22px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;margin-right:auto;flex:0 0 auto}
+.brand img{display:block;height:54px;width:auto;max-width:none;background:#fff;border-radius:10px;padding:3px;object-fit:contain}
+.main-nav{display:flex;align-items:center;gap:22px}
+.main-nav a{color:#fff;font-weight:700;font-size:15px;padding:6px 0;text-decoration:none}
+.main-nav a:hover,.main-nav a[aria-current="page"]{color:var(--yellow);text-decoration:none}
+.header-call{display:flex;flex-direction:row;align-items:center;gap:8px;color:#fff;background:var(--blue);padding:9px 15px;border-radius:10px;line-height:1;text-decoration:none}
+.header-call:hover{background:var(--blue-dark);text-decoration:none}
+.header-call span{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:1}
+.header-call strong{font-size:16px;white-space:nowrap}
+.nav-toggle,.nav-toggle-label{display:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:950px){.main-nav{gap:14px}.header-call{display:none}}
+@media(max-width:720px){
+  :root{--header-h:60px}
+  .brand img{height:46px}
+  .nav-toggle-label{display:flex;flex-direction:column;gap:5px;cursor:pointer}
+  .nav-toggle-label .bar{display:block;width:27px;height:3px;background:#fff;border-radius:3px}
+  .main-nav{position:absolute;left:0;right:0;top:60px;background:var(--navy);display:none;flex-direction:column;align-items:flex-start;padding:18px 22px;border-top:1px solid rgba(255,255,255,.1)}
+  .nav-toggle:checked~.main-nav{display:flex}
+}
+</style>
+<header class="site-header">
+<div class="header-inner">
+<a aria-label="Trident Electric Pro home" class="brand" href="/">
+<img alt="Trident Electric Pro logo" fetchpriority="high" height="54" src="/images/trident-electric-pro-logo.webp" width="54"/>
+</a>
+<input class="nav-toggle" id="nav-toggle" type="checkbox"/>
+<label class="nav-toggle-label" for="nav-toggle"><span class="sr-only">Open navigation</span><span class="bar"></span><span class="bar"></span><span class="bar"></span></label>
+<nav aria-label="Primary navigation" class="main-nav"><a href="/">Home</a><a href="/services/">Services</a><a href="/services/christmas-holiday-electrical-services/">Holiday Services</a><a href="/locations/">Service Areas</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+<a aria-label="Call Trident Electric at (855) 599-0507" class="header-call" href="tel:+18555990507"><span>Call Now</span><strong>(855) 599-0507</strong></a>
+</div>
+</header>
+</div>
 <main id="main">
-  <section class="nf-hero">
-    <div class="container">
-      <span class="eyebrow">Error 404</span>
-      <p class="nf-code" aria-hidden="true">4<span>0</span>4</p>
-      <h1>This page has lost power</h1>
-      <p>The page you were looking for may have moved or no longer exists. Try one of the links below, or call us and we will help you directly.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="/">Back to Home</a>
-        <a class="btn btn-outline" href="tel:+18555990507">Call (855) 599-0507</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="nf-links" aria-labelledby="nf-popular">
-    <div class="container">
-      <h2 id="nf-popular">Popular pages</h2>
-      <ul class="nf-grid">
-        <li><a href="/services/">All Services<small>Repairs, wiring, panels and more</small></a></li>
-        <li><a href="/services/electrical-repairs/">Electrical Repairs<small>Troubleshooting and fixes</small></a></li>
-        <li><a href="/services/electrical-panel-upgrades/">Panel Upgrades<small>Safer, higher-capacity service</small></a></li>
-        <li><a href="/services/ev-charger-installation/">EV Charger Installation<small>Home and commercial charging</small></a></li>
-        <li><a href="/locations/">Service Areas<small>Find your city</small></a></li>
-        <li><a href="/contact/">Contact Us<small>Request an estimate</small></a></li>
-      </ul>
-    </div>
-  </section>
+<section class="nf-hero">
+<div class="container">
+<span class="eyebrow">Error 404</span>
+<p aria-hidden="true" class="nf-code">4<span>0</span>4</p>
+<h1>This page has lost power</h1>
+<p>The page you were looking for may have moved or no longer exists. Try one of the links below, or call us and we will help you directly.</p>
+<div class="actions">
+<a class="btn btn-primary" href="/">Back to Home</a>
+<a class="btn btn-outline" href="tel:+18555990507">Call (855) 599-0507</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="nf-popular" class="nf-links">
+<div class="container">
+<h2 id="nf-popular">Popular pages</h2>
+<ul class="nf-grid">
+<li><a href="/services/">All Services<small>Repairs, wiring, panels and more</small></a></li>
+<li><a href="/services/electrical-repairs/">Electrical Repairs<small>Troubleshooting and fixes</small></a></li>
+<li><a href="/services/electrical-panel-upgrades/">Panel Upgrades<small>Safer, higher-capacity service</small></a></li>
+<li><a href="/services/ev-charger-installation/">EV Charger Installation<small>Home and commercial charging</small></a></li>
+<li><a href="/locations/">Service Areas<small>Find your city</small></a></li>
+<li><a href="/contact/">Contact Us<small>Request an estimate</small></a></li>
+</ul>
+</div>
+</section>
 </main>
-
-<footer id="site-footer" data-include="/footer.html"><noscript><div class="noscript-nav"><span>Trident Electric &middot; 999 110th Ave NE, Bellevue, WA 98004 &middot; <a href="tel:+18555990507">(855) 599-0507</a> &middot; <a href="mailto:tridentelectricpro@gmail.com">tridentelectricpro@gmail.com</a> &middot; <a href="/services/">Services</a> &middot; <a href="/locations/">Service Areas</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms/">Terms</a></span></div></noscript></footer>
-
+<footer id="site-footer"><!-- /footer.html : universal site footer. Edit here and every page updates. Contains its own CSS. -->
+<style>
+.site-footer{background:#0B1F33;color:#dbe8f2;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+.site-footer *{box-sizing:border-box}
+.site-footer a{text-decoration:none}
+.site-footer .eyebrow{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.13em;color:#FFC400;text-transform:uppercase;margin-bottom:12px}
+.site-footer .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:12px;font-weight:800;border:2px solid transparent}
+.site-footer .btn-yellow{background:#FFC400;color:#0B1F33}
+.footer-cta{max-width:1240px;margin:auto;padding:34px 22px;display:flex;align-items:center;justify-content:space-between;gap:25px;border-bottom:1px solid rgba(255,255,255,.13)}
+.footer-cta h2{color:#fff;margin:4px 0 0;font-size:24px;line-height:1.25}
+.footer-main{max-width:1240px;margin:auto;padding:46px 22px;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px}
+.footer-main h3{color:#fff;margin:0 0 10px;font-size:18px}
+.footer-main a{display:block;color:#dbe8f2;margin:7px 0}
+.footer-main a:hover{color:#FFC400}
+.footer-main p,.footer-main address{color:#aebdca;font-style:normal;margin:0 0 12px}
+.footer-brand .footer-logo{display:inline-block;margin:0 0 16px}
+.footer-brand img{display:block;width:auto;height:92px;max-width:100%;background:#fff;border-radius:12px;padding:4px;object-fit:contain}
+.footer-main .footer-hours{font-size:14px}
+.footer-bottom{max-width:1240px;margin:auto;padding:17px 22px;border-top:1px solid rgba(255,255,255,.13);display:flex;justify-content:space-between;gap:15px;color:#9eb0bf;font-size:13px}
+.mobile-call{display:none}
+@media(max-width:950px){.footer-main{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){
+  .footer-cta,.footer-bottom{flex-direction:column;align-items:flex-start}
+  .footer-main{grid-template-columns:1fr}
+  .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:999;background:#FFC400;color:#0B1F33;font-weight:900;justify-content:center;align-items:center;gap:8px;padding:14px;box-shadow:0 -6px 20px rgba(0,0,0,.25);text-decoration:none;font-family:inherit}
+  body{padding-bottom:52px}
+}
+</style>
+<footer class="site-footer">
+<div class="footer-cta">
+<div><span class="eyebrow">TRIDENT ELECTRIC PRO</span><h2>Need electrical service? We're ready to help.</h2></div>
+<a class="btn btn-yellow" href="tel:+18555990507">Call (855) 599-0507</a>
+</div>
+<div class="footer-main">
+<div class="footer-brand">
+<a aria-label="Trident Electric Pro home" class="footer-logo" href="/"><img alt="Trident Electric Pro logo" height="92" loading="lazy" src="/images/trident-electric-pro-logo.webp" width="92"/></a>
+<p>Residential and commercial electrical services for repairs, installations, wiring, panels, lighting, EV chargers, generators, and electrical upgrades.</p>
+<a href="tel:+18555990507">(855) 599-0507</a>
+<a href="mailto:info@tridentelectricpro.com">info@tridentelectricpro.com</a>
+<address>Trident Electric<br/>999 110th Ave NE<br/>Bellevue, WA 98004</address>
+<p class="footer-hours">Hours: Monday–Saturday, 8:00 AM–5:00 PM · 24/7 emergency line: (855) 599-0507</p>
+</div>
+<div><h3>Services</h3><a href="/services/electrical-repairs/">Electrical Repairs</a><a href="/services/electrical-installation/">Electrical Installation</a><a href="/services/electrical-panel-upgrades/">Panel Upgrades</a><a href="/services/electrical-wiring/">Electrical Wiring</a><a href="/services/lighting-electrical-fixtures/">Lighting &amp; Fixtures</a><a href="/services/ev-charger-installation/">EV Charger Installation</a><a href="/services/generator-services/">Generator Services</a><a href="/services/commercial-electrical/">Commercial Electrical</a><a href="/services/">All Electrical Services</a><a href="/services/christmas-holiday-electrical-services/">Christmas &amp; Holiday Services</a></div>
+<div><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/locations/">Service Areas</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a></div>
+<div><h3>Service Areas</h3><p><a href="/locations/washington/bellevue-home-electrician/">Bellevue</a> · <a href="/locations/washington/kirkland-home-electrician/">Kirkland</a> · <a href="/locations/washington/redmond-home-electrician/">Redmond</a> · <a href="/locations/washington/sammamish-home-electrician/">Sammamish</a> · <a href="/locations/washington/issaquah-home-electrician/">Issaquah</a> · <a href="/locations/washington/mercer-island-home-electrician/">Mercer Island</a></p><a href="/locations/">All service areas</a></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Trident Electric. All rights reserved.</span><span>Residential • Commercial • Electrical Service</span></div>
+</footer>
+<a aria-label="Call Trident Electric" class="mobile-call" href="tel:+18555990507">Call (855) 599-0507</a>
+</footer>
 <script>
 /* Loads the universal header and footer. Edit /header.html and /footer.html once to change every page. */
 (function(){
